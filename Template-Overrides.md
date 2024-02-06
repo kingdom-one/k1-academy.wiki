@@ -1,0 +1,2 @@
+- [Original Documentation](https://lifterlms.com/docs/lifterlms-templates/#template-overrides)
+- [Templates Repo on Github](https://github.com/gocodebox/lifterlms/tree/trunk/templates)
